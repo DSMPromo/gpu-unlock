@@ -1,0 +1,15 @@
+{"gpu":"NVIDIA GeForce RTX 4090 Laptop GPU","sms":76,"cc":"8.9","driver":"595.112.07","vbios":"95.03.3E.00.0A","power_limit_w":80,"seconds_per_test":3.0,"gemm_n":8192,
+ "results":[
+  {"test":"bf16_acc_fp32","part":"mma_peak","capped_on_geforce":true,"tflops":143.45,"sm_mhz":1849,"tflops_per_ghz":77.58,"watts":79.8,"temp_c":56,"throttle_reasons":"0x4"},
+  {"test":"fp16_acc_fp32","part":"mma_peak","capped_on_geforce":true,"tflops":143.80,"sm_mhz":1845,"tflops_per_ghz":77.95,"watts":80.2,"temp_c":60,"throttle_reasons":"0x4"},
+  {"test":"tf32_acc_fp32","part":"mma_peak","capped_on_geforce":true,"tflops":80.23,"sm_mhz":2064,"tflops_per_ghz":38.88,"watts":79.9,"temp_c":62,"throttle_reasons":"0x4"},
+  {"test":"fp16_acc_fp16","part":"mma_peak","capped_on_geforce":false,"tflops":152.23,"sm_mhz":1958,"tflops_per_ghz":77.77,"watts":79.9,"temp_c":63,"throttle_reasons":"0x4"},
+  {"test":"int8_acc_int32","part":"mma_peak","capped_on_geforce":false,"tflops":289.16,"sm_mhz":1863,"tflops_per_ghz":155.24,"watts":79.9,"temp_c":63,"throttle_reasons":"0x4"},
+  {"test":"gemm_bf16_acc_fp32","part":"cublas_gemm","capped_on_geforce":true,"tflops":78.32,"sm_mhz":1047,"tflops_per_ghz":74.77,"watts":79.9,"temp_c":62,"throttle_reasons":"0x4"},
+  {"test":"gemm_fp16_acc_fp32","part":"cublas_gemm","capped_on_geforce":true,"tflops":63.06,"sm_mhz":1089,"tflops_per_ghz":57.92,"watts":80.1,"temp_c":63,"throttle_reasons":"0x4"},
+  {"test":"gemm_tf32","part":"cublas_gemm","capped_on_geforce":true,"tflops":52.32,"sm_mhz":1390,"tflops_per_ghz":37.63,"watts":79.9,"temp_c":64,"throttle_reasons":"0x4"},
+  {"test":"gemm_fp16_acc_fp16","part":"cublas_gemm","capped_on_geforce":false,"tflops":110.03,"sm_mhz":1485,"tflops_per_ghz":74.10,"watts":79.7,"temp_c":65,"throttle_reasons":"0x4"},
+  {"test":"gemm_fp32_plain","part":"cublas_gemm","capped_on_geforce":false,"tflops":19.57,"sm_mhz":1398,"tflops_per_ghz":14.00,"watts":79.9,"temp_c":66,"throttle_reasons":"0x4"}
+ ],
+ "mma_capped_vs_control_per_ghz":1.002,"gemm_capped_vs_control_per_ghz":1.009,"verdict":"UNLOCKED",
+ "gemm_bf16_tflops":78.32,"max_gain_pct_at_this_power_limit":41,"bf16_gemm_checksum":"852578a6347ef40f"}
